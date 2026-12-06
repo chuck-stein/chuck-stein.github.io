@@ -18,6 +18,12 @@ It's available on all streaming platforms, or you can purchase it on Bandcamp fo
 </p>
 
 <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/album/7bzxwIg5XRQwNCrd8gxwEn?utm_source=generator&si=d01751d1d02f4b83" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+<div style="display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; margin:1rem 0;">
+  <img src="../assets/projects/exit-plan/vinyl-front.jpg" alt="Exit Plan vinyl jacket front cover" style="width:100%; height:auto;" />
+  <img src="../assets/projects/exit-plan/vinyl-back.jpg" alt="Exit Plan vinyl jacket back cover with band photos and track listing" style="width:100%; height:auto;" />
+</div>
+
 <br />
 
 ## Liner Notes
